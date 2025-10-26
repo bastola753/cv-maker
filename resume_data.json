@@ -1,0 +1,78 @@
+{
+  "name": "Alex Johnson",
+  "contact_info": "555-123-4567 · Chicago, IL 60601 · alex.johnson@email.com · linkedin.com/in/alexjohnson",
+  "title": "DATA ANALYST",
+  "subtitle": "Data Integration | ETL Automation | SQL | Python | Power BI",
+  "summary": "Data Analyst with 3+ years of experience in data analytics, ETL automation, and reporting. Proven ability to manage and integrate complex datasets, build analytical models, and support strategic business initiatives. Skilled in SQL, Python, and Power BI with a strong academic foundation in quantitative analysis. Adept at translating data-driven insights into actionable business recommendations for technical and non-technical stakeholders.",
+  "skills": [
+    "Data Analytics: Performance metrics, trend analysis, KPI development, data validation",
+    "ETL & Data Integration: Workflow automation, data pipelines, system-to-system integration",
+    "Visualization & Reporting: Power BI, Tableau, Excel dashboards, interactive reporting",
+    "Programming & Querying: SQL, Python, VBA, R (basic), data automation and transformation",
+    "Collaboration & Communication: Cross-functional teamwork, stakeholder reporting, business process improvement"
+  ],
+  "experiences": [
+    {
+      "company": "DataCore Analytics – New York, NY",
+      "title": "Quantitative Analyst",
+      "date": "01/2024 – 01/2025",
+      "bullets": [
+        "Designed and automated ETL workflows to streamline client reporting, reducing data delivery time by 20%.",
+        "Developed predictive financial models in Python to evaluate portfolio performance, improving forecast accuracy by 40%.",
+        "Collaborated with finance and compliance teams to ensure consistency across enterprise-wide reporting systems.",
+        "Built Power BI dashboards and Excel summaries for investment committees, improving transparency in decision-making.",
+        "Supported strategic projects by analyzing valuation trends across industries to guide $100M+ investment allocations."
+      ]
+    },
+    {
+      "company": "EuroBank Group – Berlin, Germany",
+      "title": "Risk Management Intern",
+      "date": "08/2023 – 12/2023",
+      "bullets": [
+        "Automated reconciliation of investment data across multiple platforms, improving data consistency by 10%.",
+        "Created KPI dashboards in Excel and VBA to track portfolio risk exposure and performance metrics.",
+        "Assisted in preparing client due diligence reports by validating key financial inputs and ensuring compliance standards.",
+        "Streamlined reporting workflows that reduced manual processing and improved turnaround times for client requests."
+      ]
+    },
+    {
+      "company": "TechWorks Solutions – Austin, TX",
+      "title": "Software Engineer",
+      "date": "01/2020 – 08/2021",
+      "bullets": [
+        "Developed internal analytics tools and dashboards to support operations and client projects.",
+        "Optimized SQL queries and refactored legacy code, improving system performance by 50%.",
+        "Automated workforce planning and reporting workflows to support management decision-making."
+      ]
+    },
+    {
+      "company": "RetailPro Inc. – Dallas, TX",
+      "title": "Data Analyst Intern",
+      "date": "05/2019 – 08/2019",
+      "bullets": [
+        "Performed monthly variance analysis on sales and inventory data, improving forecasting accuracy by 15%.",
+        "Optimized SQL-based lookup processes, reducing query times and enhancing daily reporting efficiency."
+      ]
+    },
+    {
+      "company": "HealthSure Corp. – Denver, CO",
+      "title": "IT Intern",
+      "date": "01/2018 – 12/2018",
+      "bullets": [
+        "Automated payroll and HR data reporting using Excel and VBA, cutting manual effort by 90%.",
+        "Generated monthly performance reports for management, improving data accuracy and reporting timeliness."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "university": "University of Munich – Munich, Germany",
+      "degree": "Master of Science – Quantitative Finance, December 2023"
+    },
+    {
+      "university": "University of Illinois – Urbana-Champaign, IL",
+      "degree": "Bachelor of Science – Applied Mathematics, December 2019"
+    }
+  ],
+  "output_path": "Johnson_DataAnalyst_SampleCV.docx"
+}
